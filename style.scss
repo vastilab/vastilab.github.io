@@ -569,21 +569,6 @@ tbody tr:nth-child(odd) th {
 .highlight .il { color: #009999 } /* Literal.Number.Integer.Long */
 
 // customization
-.pos_header {
-  margin-left: 2rem;
-}
-
-.people {
-  margin: auto;
-  text-align: center;
-  margin-top: 0.75em;
-}
-
-.list-item-people {
-  display: inline-block;
-  padding-right: 1em;
-}
-
 .list-post-title img {
   margin-bottom: 0.75em;
   margin-top: 1.25em;
@@ -638,76 +623,6 @@ tbody tr:nth-child(odd) th {
 .navbar-toggle, .navbar-default .navbar-toggle:hover {
   border: none;
   background-color: #FFF;
-}
-
-
-/* 3列网格：一排3个 */
-.people-grid{
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px 24px;   /* 行间距、列间距 */
-  align-items: start;
-}
-
-.list-item-people{
-  text-align: center;
-}
-
-/* 固定 214×214 的头像容器 */
-.avatar-box{
-  width: 214px;
-  height: 214px;
-  margin: 0 auto 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-
-  /* 可选：让方块更“卡片化”一点 */
-  background: #f5f5f5;
-  border-radius: 12px;
-}
-
-/* 关键：让图片在方块里“等比缩放 + 最长边贴到 214 + 居中” */
-.avatar-img{
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-  display: block;
-}
-
-@media (max-width: 700px){ .people-grid{ grid-template-columns: repeat(2, 214px); } } 
-@media (max-width: 480px){ .people-grid{ grid-template-columns: repeat(1, 214px); } }
-
-
-.people-sections{
-  display: flex;
-  flex-direction: column;
-  gap: 56px;          /* Founder / Team Member / Alumni 之间的距离 */
-}
-
-.people-section{
-  margin: 0;          /* 用 gap 控制间距，就别用 margin-bottom 了 */
-}
-
-.people-section .pos_header{
-  margin-bottom: 14px; /* 标题和网格的距离 */
-}
-
-.people-grid{
-  display: grid;
-  grid-template-columns: repeat(3, 214px);
-  gap: 28px 24px;
-  justify-content: center;
-}
-
-@media screen and (max-width: 700px){
-  .people-grid{ grid-template-columns: repeat(2, 214px); }
-}
-
-@media screen and (max-width: 480px){
-  .people-grid{ grid-template-columns: repeat(1, 214px); }
 }
 
 .navbar .container{

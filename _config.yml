@@ -24,8 +24,6 @@ highlighter:        rouge
 nav:
   - name:           "home"
     href:           "/"
-  - name:           "people"
-    href:           "/people"
   - name:           "projects"
     href:           "/projects"
   #- name:           "resources"
@@ -51,15 +49,3 @@ defaults:
       type:         "posts"
     values:
       layout:       "post"
-  -
-    scope:
-      path:         ""
-      type:         "people"
-    values:
-      layout:       "profile"
-
-
-collections:
-  people:
-    output: true
-    permalink: /people/:title/index.html
